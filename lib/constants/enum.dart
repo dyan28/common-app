@@ -1,0 +1,1 @@
+enum ListMessageType { personal, group }

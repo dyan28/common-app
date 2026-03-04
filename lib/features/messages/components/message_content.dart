@@ -1,7 +1,7 @@
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/generated/assets.gen.dart';
-import 'package:chat_module/models/message.dart';
-import 'package:chat_module/utils/extensions.dart';
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/generated/assets.gen.dart';
+import 'package:common_app/models/message.dart';
+import 'package:common_app/utils/extensions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:image_picker/image_picker.dart';
@@ -65,7 +65,7 @@ class MessageContent extends StatelessWidget {
                       ),
                       child: SvgPicture.asset(
                         Assets.icons.icOnline.path,
-                        package: 'chat_module',
+                        package: 'common_app',
                       ),
                     ),
                   ),

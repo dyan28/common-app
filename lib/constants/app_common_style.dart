@@ -1,4 +1,4 @@
-import 'package:chat_module/generated/fonts.gen.dart';
+import 'package:common_app/generated/fonts.gen.dart';
 import 'package:flutter/material.dart';
 
 class AppCommonStyle {

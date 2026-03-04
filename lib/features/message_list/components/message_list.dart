@@ -1,6 +1,7 @@
-import 'package:chat_module/features/message_list/components/message_item_view.dart';
-import 'package:chat_module/features/messages/views/message_page.dart';
-import 'package:chat_module/models/message_item.dart';
+
+import 'package:common_app/features/message_list/components/message_item_view.dart';
+import 'package:common_app/features/messages/views/message_page.dart';
+import 'package:common_app/models/message_item.dart';
 import 'package:flutter/material.dart';
 
 class MessageList extends StatelessWidget {

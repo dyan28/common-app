@@ -1,6 +1,6 @@
-import 'package:chat_module/features/photo_picker/photo_picker_controller.dart';
-import 'package:chat_module/features/photo_picker/ui/image_item_widget.dart';
-import 'package:chat_module/utils/extensions.dart';
+import 'package:common_app/features/photo_picker/photo_picker_controller.dart';
+import 'package:common_app/features/photo_picker/ui/image_item_widget.dart';
+import 'package:common_app/utils/extensions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:photo_manager/photo_manager.dart';

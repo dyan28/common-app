@@ -1,6 +1,6 @@
-import 'package:chat_module/components/search_form_field.dart';
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/features/message_list/components/message_list.dart';
+import 'package:common_app/components/search_form_field.dart';
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/features/message_list/components/message_list.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -43,38 +43,7 @@ class _MessageListPageState extends ConsumerState<MessageListPage>
         ),
         backgroundColor: Colors.white,
       ),
-      body: Column(
-        children: [
-          SearchFormField(),
-          TabBar(
-            controller: _tabController,
-            tabs: myTabs,
-            onTap: (value) {
-              
-            },
-            labelStyle: AppCommonStyle.bodyMedium.copyWith(
-              fontSize: 14,
-              color: AppCommonStyle.green4CBA5B,
-            ),
-            indicatorColor: AppCommonStyle.green4CBA5B,
-            unselectedLabelColor: AppCommonStyle.back100,
-          
-            indicatorSize: TabBarIndicatorSize.tab,
-          ),
-          Expanded(
-            child: TabBarView(
-              physics: NeverScrollableScrollPhysics(),
-              controller: _tabController,
-              children: [
-                MessageList(),
-                Center(
-                  child: Text('Không có cuộc trò chuyện nào'),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
+      body: MessageList(),
     );
   }
 }

@@ -1,13 +1,13 @@
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/features/messages/components/input_message_form.dart';
-import 'package:chat_module/features/messages/components/message_content.dart';
-import 'package:chat_module/features/messages/controllers/message_controller.dart';
-import 'package:chat_module/features/photo_picker/photo_picker_controller.dart';
-import 'package:chat_module/features/photo_picker/ui/select_picture_view.dart';
-import 'package:chat_module/generated/assets.gen.dart';
-import 'package:chat_module/models/message.dart';
-import 'package:chat_module/models/message_item.dart';
-import 'package:chat_module/utils/extensions.dart';
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/features/messages/components/input_message_form.dart';
+import 'package:common_app/features/messages/components/message_content.dart';
+import 'package:common_app/features/messages/controllers/message_controller.dart';
+import 'package:common_app/features/photo_picker/photo_picker_controller.dart';
+import 'package:common_app/features/photo_picker/ui/select_picture_view.dart';
+import 'package:common_app/generated/assets.gen.dart';
+import 'package:common_app/models/message.dart';
+import 'package:common_app/models/message_item.dart';
+import 'package:common_app/utils/extensions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -107,7 +107,7 @@ class _MessagePageState extends ConsumerState<MessagePage> {
                     children: [
                       SvgPicture.asset(
                         Assets.icons.icOnline.path,
-                        package: 'chat_module',
+                        package: 'common_app',
                       ),
                       SizedBox(width: 4),
                       Text(
@@ -128,6 +128,7 @@ class _MessagePageState extends ConsumerState<MessagePage> {
             Assets.icons.icPhone.path,
             width: 24,
             height: 24,
+            package: 'common_app',
             colorFilter: ColorFilter.mode(
               Color(0xff414141),
               BlendMode.srcIn,
@@ -139,6 +140,7 @@ class _MessagePageState extends ConsumerState<MessagePage> {
               Assets.icons.icSearch.path,
               width: 24,
               height: 24,
+              package: 'common_app',
               colorFilter: ColorFilter.mode(
                 Color(0xff414141),
                 BlendMode.srcIn,

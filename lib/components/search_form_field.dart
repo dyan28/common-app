@@ -1,5 +1,6 @@
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/generated/assets.gen.dart';
+
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/generated/assets.gen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -32,6 +33,7 @@ class SearchFormField extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 16),
               child: SvgPicture.asset(
                 Assets.icons.icSearch.path,
+                package: 'common_app',
                 height: 20,
                 width: 20,
                 colorFilter:

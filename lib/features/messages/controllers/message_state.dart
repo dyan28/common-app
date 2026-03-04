@@ -1,4 +1,4 @@
-import 'package:chat_module/models/message.dart';
+import 'package:common_app/models/message.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 part 'message_state.freezed.dart';
 

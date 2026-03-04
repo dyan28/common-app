@@ -1,4 +1,4 @@
-import 'package:chat_module/features/photo_picker/photo_picker_state.dart';
+import 'package:common_app/features/photo_picker/photo_picker_state.dart';
 import 'package:photo_manager/photo_manager.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 

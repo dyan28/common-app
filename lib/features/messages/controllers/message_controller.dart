@@ -1,6 +1,7 @@
-import 'package:chat_module/features/messages/controllers/message_state.dart';
-import 'package:chat_module/features/photo_picker/photo_picker_controller.dart';
-import 'package:chat_module/models/message.dart';
+
+import 'package:common_app/features/messages/controllers/message_state.dart';
+import 'package:common_app/features/photo_picker/photo_picker_controller.dart';
+import 'package:common_app/models/message.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:photo_manager/photo_manager.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';

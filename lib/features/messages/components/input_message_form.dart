@@ -1,6 +1,6 @@
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/generated/assets.gen.dart';
-import 'package:chat_module/models/message.dart';
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/generated/assets.gen.dart';
+import 'package:common_app/models/message.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -72,7 +72,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
               },
               child: SvgPicture.asset(
                 Assets.icons.icSend.path,
-                package: 'chat_module',
+                package: 'common_app',
               ),
             )
           ],
@@ -89,7 +89,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
             Assets.icons.icAttachment.path,
             height: 24,
             width: 24,
-            package: 'chat_module',
+            package: 'common_app',
           ),
           SizedBox(width: 8),
           GestureDetector(
@@ -100,7 +100,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
               Assets.icons.icImage.path,
               height: 24,
               width: 24,
-              package: 'chat_module',
+              package: 'common_app',
             ),
           ),
           SizedBox(width: 8),
@@ -130,7 +130,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
                           .copyWith(right: 8),
                   child: SvgPicture.asset(
                     Assets.icons.icSmile.path,
-                    package: 'chat_module',
+                    package: 'common_app',
                   ),
                 ),
                 suffixIcon: GestureDetector(
@@ -148,7 +148,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
                         const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
                     child: SvgPicture.asset(
                       Assets.icons.icSend.path,
-                      package: 'chat_module',
+                      package: 'common_app',
                     ),
                   ),
                 ),
@@ -167,7 +167,7 @@ class _InputMessageFormState extends State<InputMessageForm> {
             ),
             child: SvgPicture.asset(
               Assets.icons.icVoice.path,
-              package: 'chat_module',
+              package: 'common_app',
               colorFilter: ColorFilter.mode(Colors.white, BlendMode.srcIn),
             ),
           )

@@ -1,6 +1,7 @@
-import 'package:chat_module/constants/app_common_style.dart';
-import 'package:chat_module/models/message_item.dart';
-import 'package:chat_module/utils/extensions.dart';
+
+import 'package:common_app/constants/app_common_style.dart';
+import 'package:common_app/models/message_item.dart';
+import 'package:common_app/utils/extensions.dart';
 import 'package:flutter/material.dart';
 
 class MessageItemView extends StatelessWidget {

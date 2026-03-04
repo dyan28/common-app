@@ -1,4 +1,4 @@
-# chat_module
+# common-app
 
 A new Flutter project.
 
